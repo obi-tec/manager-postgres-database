@@ -34,7 +34,7 @@
     "eslint-plugin-jest": "^26.0.0",
     "jest": "^27.4.7",
     "jest-extended": "^2.0.0",
-    "jest-junit": "^13.0.0"
+    "jest-junit": "^17.0.0"
   },
   "dependencies": {
     "@obi-tec/express-response-models": "^1.0.3",
